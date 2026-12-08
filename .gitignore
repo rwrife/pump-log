@@ -34,3 +34,4 @@ asc_private/
 # Editors
 .vscode/
 .idea/
+.worktrees/

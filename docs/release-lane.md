@@ -2,7 +2,7 @@
 
 ## Overview
 
-Pump Log ships internal TestFlight builds through a manual-dispatch GitHub Actions workflow (`.github/workflows/release.yml`).
+Pump Log has a manual-dispatch TestFlight workflow (`.github/workflows/release.yml`), but a processed TestFlight build has not yet been verified (issue #8).
 The release pipeline executes `xcodebuild archive` and `-exportArchive` using the App Store Connect API key secrets configured on the repository, asserts registered identifiers and device family boundaries on the resulting `.xcarchive`, and polls the App Store Connect API until the uploaded build finishes processing.
 
 ## Configuration & Credentials

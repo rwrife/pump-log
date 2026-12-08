@@ -127,18 +127,19 @@ a current dependency — no foldable SDK APIs are used or assumed today.
 
 ## Current status & milestones
 
-**Status: issue #5 quick-log implemented locally on `feat/issue-5-quick-log`; Apple CI verification pending.**
-The app now opens an on-device SQLite store, supports vehicle add/retire, fill and
-service entry, versioned corrections, and resolved-fill MPG evidence. The pinned
-Apple build and XCUITest remain CI verification after publication; Linux package
-tests do not compile the SwiftUI target.
+The app opens an on-device SQLite store and supports vehicle management, fill and
+service ledgers, statistics, backup and export. The pinned Apple CI builds the
+SwiftUI app for the iPhone simulator and runs UI tests; Linux package tests do not
+compile the app target. A signed TestFlight release is not yet verified (issue #8).
 
 1. ✅ Repo scaffold (docs, toolchain pin, backlog).
 2. ✅ Swift package domain core (PumpKit) + skeleton app + pinned CI (issue #1).
 3. ✅ GRDB store + migrations + fixtures (issue #2).
 4. ✅ Fill/service ledgers + economy/cost engines with unknown-safe semantics (issues #3–4).
-5. Quick-log UI, ledgers and retirement (issue #5); broader workspace layout (issue #6) remains separate.
-6. Backup/export + TestFlight release with real evidence (issue #7).
+5. ✅ Quick-log UI, ledgers and retirement (issue #5).
+6. ✅ Accessible stats and workspace layout (issue #6).
+7. ✅ Backup, export and deletion (issue #7).
+8. TestFlight release with real processed-build evidence remains blocked on signing assets (issue #8).
 
 ## Development / build quickstart
 
